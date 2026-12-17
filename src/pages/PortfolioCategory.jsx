@@ -38,10 +38,10 @@ export default function PortfolioCategory() {
             </span>
             {category.title.split(" ").map((word, i) => (
               <Fragment key={i}>
-                <span className="inline-block overflow-hidden py-[0.12em] -my-[0.12em] align-bottom">
+                <span className="inline-block overflow-hidden py-[0.12em] my-[-0.12em] align-bottom">
                   <span
                     data-word
-                    className="inline-block bg-gradient-to-r from-nitido-purple-deep via-nitido-purple to-nitido-red bg-clip-text text-transparent"
+                    className="inline-block bg-linear-to-r from-nitido-purple-deep via-nitido-purple to-nitido-red bg-clip-text text-transparent"
                   >
                     {word}
                   </span>

@@ -1,3 +1,4 @@
+import { Fragment } from "react";
 import { Link, Navigate, useParams } from "react-router-dom";
 import usePageTitle from "../hooks/usePageTitle";
 import { brand, portfolioCategories, categoryPath, routes } from "../data/content";
@@ -20,7 +21,7 @@ export default function PortfolioCategory() {
 
   return (
     <>
-      <section className="relative overflow-hidden bg-linear-to-b from-surface to-black pt-32 pb-12 sm:pt-40 sm:pb-16">
+      <section className="relative overflow-hidden bg-gradient-to-b from-surface to-black pt-32 pb-12 sm:pt-40 sm:pb-16">
         <CornerShards position="top-left" className="opacity-50" data-parallax="0.6" />
         <CornerShards position="bottom-right" className="opacity-30" data-parallax="0.9" />
         <div className="relative mx-auto max-w-5xl px-5 sm:px-8">
@@ -36,14 +37,16 @@ export default function PortfolioCategory() {
               {category.kicker}
             </span>
             {category.title.split(" ").map((word, i) => (
-              <span key={i} className="mr-[0.25em] inline-block overflow-hidden py-[0.12em] my-[-0.12em] align-bottom">
-                <span
-                  data-word
-                  className="inline-block bg-linear-to-r from-nitido-purple-deep via-nitido-purple to-nitido-red bg-clip-text text-transparent"
-                >
-                  {word}
-                </span>
-              </span>
+              <Fragment key={i}>
+                <span className="inline-block overflow-hidden py-[0.12em] -my-[0.12em] align-bottom">
+                  <span
+                    data-word
+                    className="inline-block bg-gradient-to-r from-nitido-purple-deep via-nitido-purple to-nitido-red bg-clip-text text-transparent"
+                  >
+                    {word}
+                  </span>
+                </span>{" "}
+              </Fragment>
             ))}
           </h1>
           {category.description && (
@@ -61,7 +64,7 @@ export default function PortfolioCategory() {
               <li key={item.src}>
                 <figure
                   data-reveal="mask"
-                  className="group relative aspect-4/5 overflow-hidden rounded-2xl border border-white/10"
+                  className="group relative aspect-[4/5] overflow-hidden rounded-2xl border border-white/10"
                 >
                   <GalleryMedia item={item} />
                 </figure>

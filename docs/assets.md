@@ -126,7 +126,7 @@ cada foto, tomando como guía las portadas de Canva (cuatro coinciden con fotos 
 | Marca personal | `marca-personal-01`, `-02`, `-03` (retratos; la persona figura en la portada de Canva de esta categoría) |
 | Fotografía de espacios | `portfolio-08-hospitalidad-sala`, `portfolio-04-hospitalidad-lobby`, `portfolio-02-hospitalidad-recepcion`, `espacios-restaurante`, `espacios-desayunos`, `portfolio-06-hospitalidad-habitacion`, `espacios-habitacion-a`, `espacios-habitacion-b` |
 | Diseño gráfico | `diseno-grafico-canoas` (pieza gráfica con texto dentro de la imagen; asignada aquí por suposición) |
-| Dron, Fotografía de producto, Producciones publicitarias, Detrás de cámara, Desarrollo web | **Sin material todavía** (IMAGE_REQUIRED): marcador "Próximamente" |
+| Dron, Fotografía de producto, Producciones publicitarias, Cobertura de eventos, Desarrollo web | **Sin material todavía** (IMAGE_REQUIRED): marcador "Próximamente" |
 
 Pendiente del cliente: exportación del Canva (PDF + fotos sin texto encima) para portadas finales, textos internos y proyectos por categoría; imagen para "Desarrollo web";
 confirmar si "Dron Services" se escribe así o "Servicios de dron" (se dejó el texto exacto de Canva).

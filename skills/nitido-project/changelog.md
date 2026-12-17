@@ -113,3 +113,9 @@ Formato: `AAAA-MM-DD — Descripción`. Agregar una entrada por cada cambio que 
 - 5 categorías con fotos (gastronómicas, inmobiliarias, marca personal, espacios, diseño gráfico) y 5 con marcador "Próximamente" (dron, producto, publicitarias, detrás de cámara, desarrollo web).
 - Verificador de marca 0/0, build y lint limpios, sin errores de JS ni imágenes rotas; probado clic, anterior/siguiente, slug inválido y móvil.
 - Pendiente: exportación de Canva (PDF + fotos limpias), proyectos por categoría, confirmar asignación de fotos y el texto "Dron Services".
+
+## 2026-12-15 — Portfolio: "Detrás de cámara" → "Cobertura de eventos"
+- Pedido del cliente: se quitó la categoría "Detrás de cámara" y en su lugar (8.ª posición) va "Cobertura de eventos": slug `cobertura-de-eventos`, `kicker: "Cobertura"`, `title: "de Eventos"` en `portfolioCategories` (content.js).
+- Sigue sin fotos (marcador "Próximamente"); no estaba en el sitemap, así que no cambia. La URL antigua `/portfolio/detras-de-camara` ya no existe y redirige a `/portfolio`.
+- Documentación actualizada (assets.md, ADR-009). Pendiente: fotos/videos de eventos.
+- Corrección de accesibilidad en `PortfolioCategory`: las palabras del título quedaban pegadas para lectores de pantalla ("DEEVENTOS"); ahora llevan espacio real entre ellas.

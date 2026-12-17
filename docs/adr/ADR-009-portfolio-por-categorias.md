@@ -19,3 +19,6 @@ leerse de forma automática (bloquea robots); la estructura se tomó de una capt
 - Agregar una foto o video = una línea en `items`. Una categoría nueva = un objeto nuevo (la ruta se crea sola).
 - `public/sitemap.xml` es estático: al llenar una categoría vacía, agregar su URL.
 - Videos: MP4 sin audio, 6–10 s, ≤4 MB, con `poster` (ver docs/assets.md).
+
+## Actualización (dic 2026)
+La categoría 8 "Detrás de cámara" se reemplazó por **"Cobertura de eventos"** (`/portfolio/cobertura-de-eventos`), misma posición, pedido del cliente.

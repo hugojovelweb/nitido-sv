@@ -21,7 +21,7 @@ export default function PortfolioCategory() {
 
   return (
     <>
-      <section className="relative overflow-hidden bg-gradient-to-b from-surface to-black pt-32 pb-12 sm:pt-40 sm:pb-16">
+      <section className="relative overflow-hidden bg-linear-to-b from-surface to-black pt-32 pb-12 sm:pt-40 sm:pb-16">
         <CornerShards position="top-left" className="opacity-50" data-parallax="0.6" />
         <CornerShards position="bottom-right" className="opacity-30" data-parallax="0.9" />
         <div className="relative mx-auto max-w-5xl px-5 sm:px-8">
@@ -64,7 +64,7 @@ export default function PortfolioCategory() {
               <li key={item.src}>
                 <figure
                   data-reveal="mask"
-                  className="group relative aspect-[4/5] overflow-hidden rounded-2xl border border-white/10"
+                  className="group relative aspect-4/5 overflow-hidden rounded-2xl border border-white/10"
                 >
                   <GalleryMedia item={item} />
                 </figure>

@@ -276,7 +276,7 @@ export const portfolioCategories = [
   { slug: "dron", kicker: "Dron", title: "Services", cover: null, textInCover: false, description: "", items: [] },
   { slug: "producto", kicker: "Fotografía", title: "de Producto", cover: null, textInCover: false, description: "", items: [] },
   { slug: "publicitarias", kicker: "Producciones", title: "Publicitarias", cover: null, textInCover: false, description: "", items: [] },
-  { slug: "detras-de-camara", kicker: "Detrás", title: "de Cámara", cover: null, textInCover: false, description: "", items: [] },
+  { slug: "cobertura-de-eventos", kicker: "Cobertura", title: "de Eventos", cover: null, textInCover: false, description: "", items: [] },
   {
     slug: "diseno-grafico",
     kicker: "Diseño",

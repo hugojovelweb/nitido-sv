@@ -28,7 +28,7 @@ Este sitio es la **Fase 1** de una plataforma digital evolutiva. Ver [`docs/road
 
 ## Requisitos
 
-- Node.js 20 LTS o superior — https://nodejs.org
+- Node.js **22.12 o superior** (ver `.nvmrc`; Vite 8 no corre con versiones más viejas) — https://nodejs.org
 - npm 10+ (viene con Node)
 
 ## Empezar
@@ -47,6 +47,7 @@ Instrucciones detalladas para **Windows**, **Debian/Xfce** y **VS Code** en [`do
 \`\`\`text
 nitido-landing/
 ├── public/brand/          # Logos e íconos oficiales (extraídos del Brand Board)
+├── public/media/          # Fotos y videos del portfolio (NO llamarla como una ruta del sitio, ver ADR-010)
 ├── public/.htaccess       # Routing SPA para Hostinger (Apache)
 ├── src/
 │   ├── components/

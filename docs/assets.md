@@ -41,7 +41,7 @@ Solo Instagram, WhatsApp y correo están confirmados en el Brand Board. El sitio
 
 Formato de cada proyecto en `src/data/content.js` → `portfolioItems`:
 `{ title, category, mediaUrl, mediaType: "image" | "video", poster }`.
-Los archivos van en `public/portfolio/` (el Drive no puede enlazarse directo).
+Los archivos van en `public/media/` (el Drive no puede enlazarse directo).
 
 | Tipo | Formato | Tamaño de imagen | Peso máximo | Notas |
 |---|---|---|---|---|
@@ -59,17 +59,17 @@ Los originales no se suben al repositorio.
 
 | Original | Archivo optimizado | Uso |
 |---|---|---|
-| `024C1DAE-E2D4-4169-8830-0DEA0E925732.png` | `public/portfolio/portfolio-01-gastronomia-bebida.webp` | Portfolio (reel) |
-| `IMG_9109.JPG` | `public/portfolio/portfolio-02-hospitalidad-recepcion.webp` | Portfolio (reel) |
-| `B818941D-9A7B-4725-AC09-C2F545884F1C.png` | `public/portfolio/portfolio-03-gastronomia-carne.webp` | Portfolio (reel) |
-| `9FFF982A-712F-4E94-9CF9-59800E46245E(1).jpg` | `public/portfolio/portfolio-04-hospitalidad-lobby.webp` | Portfolio (reel) |
-| `IMG_8415.HEIC` | `public/portfolio/portfolio-05-gastronomia-pupusas.webp` | Portfolio (reel) |
-| `IMG_9108.JPG` | `public/portfolio/portfolio-06-hospitalidad-habitacion.webp` | Portfolio (reel) |
-| `1994C0B7-D61B-47DB-ABF2-33C55F07F803.png` | `public/portfolio/portfolio-07-gastronomia-mesa.webp` | Portfolio (reel) |
-| `55634CA5-8D6E-4D62-B7F1-1EA672241782.jpg` | `public/portfolio/portfolio-08-hospitalidad-sala.webp` | Portfolio (reel) |
-| `DE22CEBE-4433-4989-810E-27269EDC0360.png` | `public/portfolio/servicios-postre.webp` | Servicios Creativos (mosaico) |
-| `IMG_2584.HEIC` | `public/portfolio/servicios-pupusas.webp` | Servicios Creativos (mosaico) |
-| `IMG_4664.JPG` | `public/portfolio/servicios-sliders.webp` | Servicios Creativos (mosaico) |
+| `024C1DAE-E2D4-4169-8830-0DEA0E925732.png` | `public/media/portfolio-01-gastronomia-bebida.webp` | Portfolio (reel) |
+| `IMG_9109.JPG` | `public/media/portfolio-02-hospitalidad-recepcion.webp` | Portfolio (reel) |
+| `B818941D-9A7B-4725-AC09-C2F545884F1C.png` | `public/media/portfolio-03-gastronomia-carne.webp` | Portfolio (reel) |
+| `9FFF982A-712F-4E94-9CF9-59800E46245E(1).jpg` | `public/media/portfolio-04-hospitalidad-lobby.webp` | Portfolio (reel) |
+| `IMG_8415.HEIC` | `public/media/portfolio-05-gastronomia-pupusas.webp` | Portfolio (reel) |
+| `IMG_9108.JPG` | `public/media/portfolio-06-hospitalidad-habitacion.webp` | Portfolio (reel) |
+| `1994C0B7-D61B-47DB-ABF2-33C55F07F803.png` | `public/media/portfolio-07-gastronomia-mesa.webp` | Portfolio (reel) |
+| `55634CA5-8D6E-4D62-B7F1-1EA672241782.jpg` | `public/media/portfolio-08-hospitalidad-sala.webp` | Portfolio (reel) |
+| `DE22CEBE-4433-4989-810E-27269EDC0360.png` | `public/media/servicios-postre.webp` | Servicios Creativos (mosaico) |
+| `IMG_2584.HEIC` | `public/media/servicios-pupusas.webp` | Servicios Creativos (mosaico) |
+| `IMG_4664.JPG` | `public/media/servicios-sliders.webp` | Servicios Creativos (mosaico) |
 
 **No usadas (pendiente de decisión del cliente):** 3 retratos de una persona en traje
 (`DSC05574/05576/05583`, posible foto para Nosotros o equipo; no se identificó a la persona),
@@ -116,10 +116,10 @@ manteniendo el nombre.
 
 ## Portfolio por categorías (nov 2026) — fotos por categoría
 
-Fotos del Drive "Fotos Profesionales" (WebP 800×1000, ≤250 KB, en `public/portfolio/`). La asignación a categorías la hizo el desarrollo según el contenido de
+Fotos del Drive "Fotos Profesionales" (WebP 800×1000, ≤250 KB, en `public/media/`). La asignación a categorías la hizo el desarrollo según el contenido de
 cada foto, tomando como guía las portadas de Canva (cuatro coinciden con fotos del Drive); **el cliente debe confirmarla** y se corrige en `content.js`.
 
-| Categoría | Fotos (archivos en `public/portfolio/`) |
+| Categoría | Fotos (archivos en `public/media/`) |
 |---|---|
 | Producciones gastronómicas | `portfolio-03-gastronomia-carne`, `portfolio-01-gastronomia-bebida`, `portfolio-07-gastronomia-mesa`, `portfolio-05-gastronomia-pupusas`, `servicios-postre`, `gastronomia-sandwich`, `gastronomia-pupusa-mano`, `servicios-pupusas`, `servicios-sliders`, `gastronomia-sopa` |
 | Producciones inmobiliarias | `inmobiliaria-fachada`, `-sala`, `-pasillo`, `-dormitorio`, `-repisa`, `-patio` |

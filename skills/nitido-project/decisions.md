@@ -16,3 +16,4 @@ Registro resumido. El detalle completo de cada decisión (contexto, opciones con
 - No hardcodear API keys del proveedor de formulario — siempre vía variable de entorno.
 | [ADR-008](/docs/adr/ADR-008-intro-video-y-footer-oficial.md) | Intro de entrada con el video de Design (iris de salida, una vez por sesión) y footer oficial fijo con firma de Hugo Jovel Web | Pedido del cliente; la cortina entre páginas se mantiene corta |
 | [ADR-009](/docs/adr/ADR-009-portfolio-por-categorias.md) | Portfolio por 10 categorías con página propia (reemplaza el reel) | Estructura que definieron los clientes en Canva; títulos editables |
+| [ADR-010](/docs/adr/ADR-010-media-redes-node.md) | `public/media` en lugar de `public/portfolio`; redes oficiales fijas; Node >=22.12 | Evita el 403 por choque ruta/carpeta, enlaces de Facebook/TikTok vacíos y fallos de build por Node viejo |

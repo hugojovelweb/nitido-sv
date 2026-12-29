@@ -36,3 +36,6 @@ Video de Design (`public/intro/`), una vez por sesión, iris de salida, saltable
 
 ## Portfolio por categorías
 Cuadrícula de 10 portadas (`PortfolioGrid`) + página por categoría (`PortfolioCategory`, `/portfolio/<slug>`). Todo editable en `content.js` → `portfolioCategories` (texto real sobre foto limpia; `textInCover` para portadas con texto en la imagen). Ver ADR-009.
+
+## Redes sociales oficiales (NO cambiar sin pedido expreso del cliente)
+Instagram @nitido_sv · WhatsApp +503 6054 5650 · Facebook "Somos Nítido" · TikTok @nitido_sv. Enlaces en `brand` (content.js); `socials` y `sameAs` (index.html) deben coincidir. Ver ADR-010.

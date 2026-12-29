@@ -119,3 +119,10 @@ Formato: `AAAA-MM-DD — Descripción`. Agregar una entrada por cada cambio que 
 - Sigue sin fotos (marcador "Próximamente"); no estaba en el sitemap, así que no cambia. La URL antigua `/portfolio/detras-de-camara` ya no existe y redirige a `/portfolio`.
 - Documentación actualizada (assets.md, ADR-009). Pendiente: fotos/videos de eventos.
 - Corrección de accesibilidad en `PortfolioCategory`: las palabras del título quedaban pegadas para lectores de pantalla ("DEEVENTOS"); ahora llevan espacio real entre ellas.
+
+## 2026-12-17 — Corrección de producción: 403, redes oficiales, Node y limpieza (ADR-010)
+- Causa del 403 en `/portfolio`: carpeta `public/portfolio` con el mismo nombre que la ruta. Renombrada a `public/media`; rutas actualizadas en content.js y docs. Verificado con simulación del `.htaccess` (antes 403, ahora 200) y con prueba de que ninguna ruta coincide con una carpeta de `dist`.
+- Redes oficiales: `facebookLink`, `tiktok`, `tiktokLink` definidos en `brand`; `socials` con las 4 redes confirmadas; `sameAs` de `index.html` con enlaces limpios (sin parámetros de compartir).
+- Node fijado: `engines >=22.12.0` + `.nvmrc` (22); `package-lock.json` sincronizado.
+- Limpieza: eliminados archivos obsoletos de versiones anteriores. Se conservaron los cambios propios del cliente (README, `PortfolioCategory.jsx`, `index.html`).
+- Pendiente: confirmar por qué producción no se actualizaba (ver docs/plan-de-publicacion.md, día 1).
